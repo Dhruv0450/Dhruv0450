@@ -1,25 +1,25 @@
 <h1 align="center">Hi, I'm Dhruv Mahajan 👋</h1>
 
 <p align="center">
-  <b>B.Tech CSE (Artificial Intelligence) · Vadodara, India</b><br/>
-  Building AI and security projects · Looking for AI/ML internships
+  <b>B.Tech CSE (Artificial Intelligence) · Vadodara, Gujarat, India</b><br/>
+  Aspiring AI/ML & Software Engineer · Looking for internships
 </p>
 
 <p align="center">
   <a href="https://dhruv0450.github.io/My-Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://github.com/Dhruv0450"><img src="https://img.shields.io/badge/GitHub-Dhruv0450-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/dhruv-mahajan-0a15213a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a second-year B.Tech CSE (AI) student who builds practical AI and backend systems, with a growing focus on **cloud security and AI security**. I like turning ambitious ideas into working prototypes and pitching them.
+Second-year B.Tech CSE (AI) student at **Parul Institute of Engineering & Technology** (2025–2029). I have hands-on exposure to web development, SQL, and AWS cloud fundamentals, and I combine a growing technical foundation with leadership experience coordinating teams and student outreach in campus and startup settings.
 
-- 🎯 Targeting **AI/ML and software engineering internships**
-- 🔐 Exploring **Cloud Security + AI Security**
-- ☁️ Completed **AWS Cloud Practitioner Essentials** (Feb 2026)
-- 🚀 Hackathon and pitch-stage experience
+- 🎯 Looking for **AI/ML and software engineering internships**
+- ☁️ Completed **AWS Cloud Practitioner Essentials**
+- 🚀 Hackathon and pitch-a-thon experience
+- 🗣 English, Hindi, Marathi
 
 ---
 
@@ -27,62 +27,60 @@ I'm a second-year B.Tech CSE (AI) student who builds practical AI and backend sy
 
 | Event | Result |
 |---|---|
-| **PitchKaro, Bharat Mandapam** | Selected to pitch **Cipher**, one of ~500 chosen from 7000+ applications |
+| **Delhi Pitch-a-Thon 2026** (PitchKaro, Bharat Mandapam) | Top 500 of 7,000+ applicants; qualified for the pitching stage with **Cipher** |
+| **Yuva Future 6.0** | Finalist |
 | **GeeksforGeeks Hackathon** | Semi-Finalist |
-| **Yuva Future** | Finalist |
-| **AWS Cloud Practitioner Essentials** | Completed Feb 2026 (AWS Training & Certification) |
-
-I've also served in campus ambassador and event management roles.
+| **Rajasthan AI Builders Pitch-a-Thon 2026** | Participant |
+| **HackDiwas 3.0** | Participant |
+| **Vadodara Hackathon 6.0** (Parul University) | Participant |
 
 ---
 
-## 📌 Featured Projects
+## 📌 Projects
 
 ### 🔐 [Cipher](https://github.com/Dhruv0450/cipher): *Making Invisible APIs Visible*
-AI-native platform that discovers zombie, shadow, and orphan APIs, then builds a **digital twin** of the API ecosystem to predict, simulate, and defend against risk.
+AI-native cybersecurity platform that discovers zombie, shadow, and orphan APIs, then builds a **digital twin** of the API ecosystem to predict, simulate, and defend against risk.
 
 `Next.js` `FastAPI` `Neo4j` `LangGraph` `GPT-4o` · [Live demo](https://aurenity-ideo20.vercel.app/)
 
-### 🕷 AEGIS-X
-Spider-inspired autonomous disaster response robot concept, with a detailed 24-section engineering design report.
+### 🌐 [Personal Portfolio Website](https://dhruv0450.github.io/My-Portfolio-/)
+Responsive portfolio built with HTML and CSS to present projects, skills, and contact details, deployed and version-controlled on GitHub.
 
-`Robotics` `Autonomy` `System Design`
-
-### 🏗 VISTA: Visual Inspection & Structural Tracking AI
-Autonomous infrastructure intelligence platform for visual inspection and structural monitoring, documented in an Engineering Design Book.
-
-`Computer Vision` `AI` `System Design`
-
-### 🚜 NEXORA OS
-Retrofit intelligence layer for heavy construction machinery, adding smart monitoring and decision support to existing equipment.
-
-`Edge AI` `IoT` `System Design`
+`HTML` `CSS` `GitHub Pages`
 
 ---
 
-## 🛠 Tech Stack
+## 💼 Experience & Leadership
 
-**Languages:** Python · C · C++ · Java · JavaScript · SQL · HTML · CSS
-
-**Backend & Cloud:** FastAPI · REST APIs · AWS · Git
-
-**AI / ML:** Scikit-learn · LangGraph · OpenAI API
-
-**Frontend & Data:** Next.js · PostgreSQL · Neo4j
+- **Manager**, Aurenity Innovations, Gandhinagar (Apr 2026 – Present): lead day-to-day operations and coordinate cross-functional teams
+- **Campus Ambassador**, GradGenious, Remote (Jul – Aug 2026): student outreach for educational and career initiatives
+- **Event & Communication Lead**, "Black Room Setup" at Aurenity Innovations (Apr 2026): primary communicator and on-ground coordinator for a 4-day student initiative
+- **Web Development Intern**, CodeClause, Vadodara (Jan – Feb 2026): built responsive front-end pages with HTML and CSS
 
 ---
 
-## 🎯 Currently
+## 🛠 Skills
 
-- 🔨 Building out **Cipher** and publishing its code
-- 📚 Strengthening **DSA** and Python/ML fundamentals
-- ☁️ Working toward the **AWS Certified Cloud Practitioner** exam
-- 🔐 Learning cloud and AI security
+**Languages:** C · C++ · Python · Java · JavaScript · SQL
+
+**Web:** HTML · CSS · JavaScript · REST APIs
+
+**Backend & Database:** SQL · PostgreSQL · Supabase · Authentication
+
+**Cloud & Tools:** AWS (basics) · Git · GitHub · VS Code
+
+**Core:** Data Structures & Algorithms · AI/ML Fundamentals · Problem Solving
+
+---
+
+## 📜 Certifications
+
+- AWS Cloud Practitioner Essentials, Amazon Web Services
+- Introduction to SQL, Simplilearn SkillUp
+- AWS Students Community Day 2025, Parul University
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to **AI/ML internships**, hackathon teams, and security-focused projects. Reach me through my [portfolio](https://dhruv0450.github.io/My-Portfolio-/) or by opening an issue on any of my repos.
-
-<p align="center"><i>"Building things that make the invisible visible."</i></p>
+Open to **internships**, hackathon teams, and collaborations. Reach me on [LinkedIn](https://www.linkedin.com/in/dhruv-mahajan-0a15213a0/) or through my [portfolio](https://dhruv0450.github.io/My-Portfolio-/).
