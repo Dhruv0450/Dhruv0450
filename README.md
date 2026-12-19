@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dhruv Mahajan 👋</h1>
+<h1 align="center">Hi, I'm Dhruv Mahajan </h1>
 
 <p align="center">
   <b>B.Tech CSE (Artificial Intelligence) · Vadodara, Gujarat, India</b><br/>
@@ -12,18 +12,18 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Second-year B.Tech CSE (AI) student at **Parul Institute of Engineering & Technology** (2025–2029). I have hands-on exposure to web development, SQL, and AWS cloud fundamentals, and I combine a growing technical foundation with leadership experience coordinating teams and student outreach in campus and startup settings.
 
-- 🎯 Looking for **AI/ML and software engineering internships**
-- ☁️ Completed **AWS Cloud Practitioner Essentials**
-- 🚀 Hackathon and pitch-a-thon experience
-- 🗣 English, Hindi, Marathi
+-  Looking for **AI/ML and software engineering internships**
+-  Completed **AWS Cloud Practitioner Essentials**
+-  Hackathon and pitch-a-thon experience
+-  English, Hindi, Marathi
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
 | Event | Result |
 |---|---|
@@ -36,21 +36,21 @@ Second-year B.Tech CSE (AI) student at **Parul Institute of Engineering & Techno
 
 ---
 
-## 📌 Projects
+## Projects
 
-### 🔐 [Cipher](https://github.com/Dhruv0450/cipher): *Making Invisible APIs Visible*
+### [Cipher](https://github.com/Dhruv0450/cipher): *Making Invisible APIs Visible*
 AI-native cybersecurity platform that discovers zombie, shadow, and orphan APIs, then builds a **digital twin** of the API ecosystem to predict, simulate, and defend against risk.
 
 `Next.js` `FastAPI` `Neo4j` `LangGraph` `GPT-4o` · [Live demo](https://aurenity-ideo20.vercel.app/)
 
-### 🌐 [Personal Portfolio Website](https://dhruv0450.github.io/My-Portfolio-/)
+### [Personal Portfolio Website](https://dhruv0450.github.io/My-Portfolio-/)
 Responsive portfolio built with HTML and CSS to present projects, skills, and contact details, deployed and version-controlled on GitHub.
 
 `HTML` `CSS` `GitHub Pages`
 
 ---
 
-## 💼 Experience & Leadership
+## Experience & Leadership
 
 - **Manager**, Aurenity Innovations, Gandhinagar (Apr 2026 – Present): lead day-to-day operations and coordinate cross-functional teams
 - **Campus Ambassador**, GradGenious, Remote (Jul – Aug 2026): student outreach for educational and career initiatives
@@ -59,7 +59,7 @@ Responsive portfolio built with HTML and CSS to present projects, skills, and co
 
 ---
 
-## 🛠 Skills
+## Skills
 
 **Languages:** C · C++ · Python · Java · JavaScript · SQL
 
@@ -73,7 +73,7 @@ Responsive portfolio built with HTML and CSS to present projects, skills, and co
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - AWS Cloud Practitioner Essentials, Amazon Web Services
 - Introduction to SQL, Simplilearn SkillUp
@@ -81,6 +81,6 @@ Responsive portfolio built with HTML and CSS to present projects, skills, and co
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 Open to **internships**, hackathon teams, and collaborations. Reach me on [LinkedIn](https://www.linkedin.com/in/dhruv-mahajan-0a15213a0/) or through my [portfolio](https://dhruv0450.github.io/My-Portfolio-/).
