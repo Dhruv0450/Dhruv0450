@@ -52,7 +52,7 @@ Responsive portfolio built with HTML and CSS to present projects, skills, and co
 
 ## Experience & Leadership
 
-- **Manager**, Aurenity Innovations, Gandhinagar (Apr 2026 – Present): lead day-to-day operations and coordinate cross-functional teams
+- **Manager**, Aurenity Innovations, Gandhinagar (Apr - Sep 2026): lead day-to-day operations and coordinate cross-functional teams
 - **Campus Ambassador**, GradGenious, Remote (Jul – Aug 2026): student outreach for educational and career initiatives
 - **Event & Communication Lead**, "Black Room Setup" at Aurenity Innovations (Apr 2026): primary communicator and on-ground coordinator for a 4-day student initiative
 - **Web Development Intern**, CodeClause, Vadodara (Jan – Feb 2026): built responsive front-end pages with HTML and CSS
